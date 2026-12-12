@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ec">
+<title>国考·江西省考 每日二十题</title>
+<meta name="description" content="每天 20 道偏难/难的国考与江西省考行测题（另附 1 道申论小题），全部当日原创命制，逐日更新。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23a33a2b'/%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23fff8ef' font-family='serif'%3E%E8%80%83%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">跳到题目</a>
+
+<header class="top">
+  <div class="brand">
+    <span class="seal" aria-hidden="true">考</span>
+    <div class="brand-text">
+      <h1>国考 · 江西省考 <em>每日二十题</em></h1>
+      <p class="sub">偏难 / 难 · 当日联网检索后原创命制 · 每天 20:00 更新</p>
+    </div>
+  </div>
+
+  <nav class="tabs" role="tablist" aria-label="视图">
+    <button role="tab" aria-selected="true" data-view="today">今日</button>
+    <button role="tab" aria-selected="false" data-view="history">历史</button>
+    <button role="tab" aria-selected="false" data-view="mistakes">错题本</button>
+    <button role="tab" aria-selected="false" data-view="about">说明</button>
+  </nav>
+
+  <div class="stamp">
+    <strong id="todayDate">--</strong>
+    <span id="updatedAt">读取中…</span>
+  </div>
+</header>
+
+<main id="main">
+  <section id="view-today" class="view" aria-labelledby="h-today">
+    <h2 class="sr-only" id="h-today">今日题目</h2>
+
+    <div class="board" id="board">
+      <div class="board-main">
+        <div class="dayhead">
+          <div class="dayhead-l">
+            <span class="daytag" id="dayTag">今日</span>
+            <span class="daymeta" id="dayMeta">加载中…</span>
+          </div>
+          <div class="timer" id="timer" aria-live="off">
+            <span class="clock" id="clock">00:00</span>
+            <button type="button" id="btnTimer" class="mini">开始</button>
+            <button type="button" id="btnTimerReset" class="mini ghost">归零</button>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="filters" id="filters" role="group" aria-label="按模块筛选"></div>
+          <div class="toolbar-r">
+            <label class="switch"><input type="checkbox" id="onlyUndone"><span>只看未做</span></label>
+            <button type="button" class="mini" id="btnRevealAll">展开全部答案</button>
+          </div>
+        </div>
+
+        <div id="questions" class="questions"></div>
+        <p class="empty" id="todayEmpty" hidden>正在装载今天的题目…</p>
+      </div>
+
+      <aside class="board-side" aria-label="答题卡">
+        <div class="sheet">
+          <h3>答题卡</h3>
+          <p class="sheet-sub">点格子跳到题目</p>
+          <div class="grid" id="answerGrid"></div>
+          <div class="legend">
+            <span><i class="dot done"></i>已答</span>
+            <span><i class="dot"></i>未答</span>
+            <span><i class="dot mark"></i>错题</span>
+          </div>
+          <div class="score">
+            <div><b id="statDone">0</b><span>已答</span></div>
+            <div><b id="statRight">0</b><span>答对</span></div>
+            <div><b id="statMark">0</b><span>错题</span></div>
+          </div>
+          <button type="button" class="wide ghost" id="btnExportMarks">导出错题清单</button>
+          <p class="hint">错题保存在本机浏览器，同时会同步进页面上的“错题本”。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="view-history" class="view" hidden aria-labelledby="h-history">
+    <h2 id="h-history">历史题目</h2>
+    <p class="lead">每天一套 20 题，从新到旧排列。</p>
+    <ul class="history" id="historyList"></ul>
+  </section>
+
+  <section id="view-mistakes" class="view" hidden aria-labelledby="h-mistakes">
+    <h2 id="h-mistakes">错题本</h2>
+    <p class="lead">这里汇总需要反复回炉的考点：标记过的题、以及命题时记录的高频错因。</p>
+    <div id="mistakesWrap"></div>
+  </section>
+
+  <section id="view-about" class="view" hidden aria-labelledby="h-about">
+    <h2 id="h-about">这份卷子怎么来的</h2>
+    <div class="about">
+      <div class="about-block">
+        <h3>命题规则</h3>
+        <ul>
+          <li>每天 <b>20 题</b>：行测 19 题（常识 5、言语 4、数量 3、判断 4、资料 3）＋申论小题 1 题。</li>
+          <li>难度只取 <b>偏难</b> 与 <b>难</b>，不出“看一眼就知道答案”的题。</li>
+          <li>命题前当日联网检索不少于 <b>10 次</b>，材料全部来自可核查的公开信源。</li>
+          <li>原创命制：参照近年国考与江西省考真题的命题角度，题干材料重写，不复用旧题。</li>
+          <li>连续 7 天内不重复考点；每题标注“陷阱”，错项按真实错因设计。</li>
+        </ul>
+      </div>
+      <div class="about-block">
+        <h3>怎么用</h3>
+        <ul>
+          <li>先通做一遍，别急着点“答案与解析”；答题卡上的红点会自动记录你标错的题。</li>
+          <li>对完答案，把错题点一下“记入错题本”，第二天的新题会尽量避开同类陷阱、隔几天再变式回炉。</li>
+          <li>资料分析题限时 6 分钟，数量关系 4 分钟，超时就标记跳过。</li>
+        </ul>
+      </div>
+      <div class="about-block">
+        <h3>数据与更新</h3>
+        <ul>
+          <li>页面由 GitHub Pages 托管，每天 20:00 之后刷新即是最新一套。</li>
+          <li>原始数据在仓库 <code>data/days/</code> 下，一天一个 JSON；<code>data/mistakes.json</code> 是错题账本。</li>
+          <li>题目材料标注来源链接与检索日期，时政与统计口径以官方发布为准。</li>
+        </ul>
+      </div>
+      <div class="about-block">
+        <h3>免责</h3>
+        <ul>
+          <li>本页为个人备考练习材料，题目为原创命制，不代表任何官方命题；引用数据以原发布单位为准。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>国考 · 江西省考 每日二十题</span>
+  <span id="footBuild">—</span>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
