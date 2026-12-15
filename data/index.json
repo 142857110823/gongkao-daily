@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-14T00:40:00+08:00",
-  "search_count": 12,
-  "total": 40,
+  "updated": "2026-12-15T22:55:00+08:00",
+  "search_count": 17,
+  "total": 60,
   "days": [
+    {
+      "date": "2026-12-15",
+      "file": "data/days/2026-12-15.json",
+      "title": "11月经济答卷 · 内陆开放新局 · 法治化营商环境",
+      "count": 20,
+      "hard": 11,
+      "search_count": 17
+    },
     {
       "date": "2026-12-14",
       "file": "data/days/2026-12-14.json",
