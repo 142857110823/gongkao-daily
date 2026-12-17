@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-15T22:55:00+08:00",
-  "search_count": 17,
-  "total": 60,
+  "updated": "2026-12-17T20:10:00+08:00",
+  "search_count": 25,
+  "total": 80,
   "days": [
+    {
+      "date": "2026-12-17",
+      "file": "data/days/2026-12-17.json",
+      "title": "2027 经济工作重大问题 · 江西人社“十五五” · 物业服务关键小事",
+      "count": 20,
+      "hard": 12,
+      "search_count": 25
+    },
     {
       "date": "2026-12-15",
       "file": "data/days/2026-12-15.json",
