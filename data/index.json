@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-17T20:10:00+08:00",
-  "search_count": 25,
-  "total": 80,
+  "updated": "2026-12-18T22:50:00+08:00",
+  "search_count": 21,
+  "total": 100,
   "days": [
+    {
+      "date": "2026-12-18",
+      "file": "data/days/2026-12-18.json",
+      "title": "2027 三农部署 · 海南封关一周年 · 农村人居环境整治",
+      "count": 20,
+      "hard": 11,
+      "search_count": 21
+    },
     {
       "date": "2026-12-17",
       "file": "data/days/2026-12-17.json",
