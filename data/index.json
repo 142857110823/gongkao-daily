@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-18T22:50:00+08:00",
-  "search_count": 21,
-  "total": 100,
+  "updated": "2026-12-19T20:28:20+08:00",
+  "search_count": 16,
+  "total": 120,
   "days": [
+    {
+      "date": "2026-12-19",
+      "file": "data/days/2026-12-19.json",
+      "title": "2027 就业优先与新动能 · 11 月能源和邮政账本 · 新就业群体权益保障",
+      "count": 20,
+      "hard": 11,
+      "search_count": 16
+    },
     {
       "date": "2026-12-18",
       "file": "data/days/2026-12-18.json",
