@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-19T20:28:20+08:00",
-  "search_count": 16,
-  "total": 120,
+  "updated": "2026-12-22T22:56:41+08:00",
+  "search_count": 19,
+  "total": 140,
   "days": [
+    {
+      "date": "2026-12-22",
+      "file": "data/days/2026-12-22.json",
+      "title": "2027 经济工作落实 · 11 月用电量里的新动能 · 公立医院公益性改革",
+      "count": 20,
+      "hard": 11,
+      "search_count": 19
+    },
     {
       "date": "2026-12-19",
       "file": "data/days/2026-12-19.json",
