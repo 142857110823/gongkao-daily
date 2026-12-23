@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-22T22:56:41+08:00",
-  "search_count": 19,
-  "total": 140,
+  "updated": "2026-12-23T20:06:58+08:00",
+  "search_count": 16,
+  "total": 160,
   "days": [
+    {
+      "date": "2026-12-23",
+      "file": "data/days/2026-12-23.json",
+      "title": "民间投资新空间 · 前11月民航出行账本 · 赣商回归与营商环境",
+      "count": 20,
+      "hard": 10,
+      "search_count": 16
+    },
     {
       "date": "2026-12-22",
       "file": "data/days/2026-12-22.json",
