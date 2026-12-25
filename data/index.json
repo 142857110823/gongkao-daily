@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-23T20:06:58+08:00",
-  "search_count": 16,
-  "total": 160,
+  "updated": "2026-12-25T08:24:21+08:00",
+  "search_count": 11,
+  "total": 180,
   "days": [
+    {
+      "date": "2026-12-25",
+      "file": "data/days/2026-12-25.json",
+      "title": "民生法治新进展 · 九章四号新纪录 · 自然资源资产‘一本账’",
+      "count": 20,
+      "hard": 10,
+      "search_count": 11
+    },
     {
       "date": "2026-12-23",
       "file": "data/days/2026-12-23.json",
