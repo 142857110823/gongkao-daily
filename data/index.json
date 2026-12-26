@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-25T08:24:21+08:00",
-  "search_count": 11,
-  "total": 180,
+  "updated": "2026-12-26T20:03:16+08:00",
+  "search_count": 10,
+  "total": 200,
   "days": [
+    {
+      "date": "2026-12-26",
+      "file": "data/days/2026-12-26.json",
+      "title": "中央政治局民主生活会·2026棉花产量账本·江西省委经济工作部署",
+      "count": 20,
+      "hard": 10,
+      "search_count": 10
+    },
     {
       "date": "2026-12-25",
       "file": "data/days/2026-12-25.json",
